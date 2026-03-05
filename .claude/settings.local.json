@@ -12,7 +12,9 @@
       "mcp__TalkToFigma__get_nodes_info",
       "mcp__TalkToFigma__set_fill_color",
       "mcp__TalkToFigma__set_focus",
-      "mcp__TalkToFigma__scan_nodes_by_types"
+      "mcp__TalkToFigma__scan_nodes_by_types",
+      "Read(//home/longdq/workspace/glstudy/docs/frontend/**)",
+      "Read(//home/longdq/workspace/glstudy/docs/gl-auth-api/**)"
     ]
   },
   "enableAllProjectMcpServers": true,

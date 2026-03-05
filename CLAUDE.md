@@ -11,7 +11,27 @@ GLStudy is an English-learning platform for Vietnamese learners. This repo (`gl-
 
 The Next.js API Routes act as a thin proxy/aggregation layer, handling JWT in httpOnly cookies and forwarding `userId` via `X-User-Id` header to downstream services after verifying auth via `gl-auth-api`.
 
-**Current state**: Sprint 1 — project scaffolding in progress. Check `docs/WORKLOG.md` before starting any task to see what's in progress.
+**Current state**: Sprint 1 — project scaffolding in progress. Check `../glstudy-kit/docs/WORKLOG.md` before starting any task to see what's in progress.
+
+## Documentation
+
+All project documentation lives at `../glstudy-kit/docs/` (one level up, shared across all services). **Always read the relevant docs before making any decision or code change.**
+
+### Doc Structure
+
+| Path | Scope |
+|---|---|
+| `../glstudy-kit/docs/WORKLOG.md` | Cross-service work log — check before starting, update as you work |
+| `../glstudy-kit/docs/AGENTS.md` | Cross-service consistency rules for all agents |
+| `../glstudy-kit/docs/00-developer-setup.md` | Environment setup across all services |
+| `../glstudy-kit/docs/01-project-overview.md` | High-level product overview |
+| `../glstudy-kit/docs/02-architecture.md` | System architecture diagram & tech stack |
+| `../glstudy-kit/docs/03-database-schema.md` | Database schemas |
+| `../glstudy-kit/docs/04-api-specification.md` | Full API contracts across services |
+| `../glstudy-kit/docs/05-frontend-architecture.md` | Frontend component structure, routes, state |
+| `../glstudy-kit/docs/06-implementation-roadmap.md` | Sprint plan & milestones |
+| `../glstudy-kit/docs/frontend/` | Frontend-specific docs (design system, etc.) |
+| `../glstudy-kit/docs/gl-auth-api/` | Auth service-specific docs |
 
 ## Commands
 
@@ -94,16 +114,17 @@ BFF endpoints at `/api/...` proxy to backend at `BACKEND_API_URL`. Auth tokens s
 
 ## Documentation Update Rules
 
-When making changes, always update the relevant docs in `docs/`:
+When making changes, always update the relevant docs in `../glstudy-kit/docs/`:
 
 | Change | Update |
 |---|---|
-| New/modified API endpoint | `docs/gl-frontend/api.md` + `docs/04-api-specification.md` |
-| New env variable | `docs/00-developer-setup.md` |
-| New dependency | `docs/02-architecture.md` § Tech Stack |
-| Service-to-service communication change | Architecture diagram in `docs/02-architecture.md` |
+| New/modified API endpoint | `../glstudy-kit/docs/frontend/api.md` + `../glstudy-kit/docs/04-api-specification.md` |
+| New env variable | `../glstudy-kit/docs/00-developer-setup.md` |
+| New dependency | `../glstudy-kit/docs/02-architecture.md` § Tech Stack |
+| Service-to-service communication change | Architecture diagram in `../glstudy-kit/docs/02-architecture.md` |
+| Design system change | `../glstudy-kit/docs/frontend/design-system.md` |
 
-Check `docs/WORKLOG.md` before starting and update it as you work. Check `docs/AGENTS.md` for the full set of cross-service consistency rules.
+Check `../glstudy-kit/docs/WORKLOG.md` before starting and update it as you work. Check `../glstudy-kit/docs/AGENTS.md` for the full set of cross-service consistency rules.
 
 ## Responsive Breakpoints
 
